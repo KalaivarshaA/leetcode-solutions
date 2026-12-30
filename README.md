@@ -12,3 +12,4 @@ Daily LeetCode solutions in Java, C++, Python and JavaScript.
 | 27 Dec 2026 | [3894. Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Easy | [View](./3894-traffic-signal-color/) |
 | 28 Dec 2026 | [3964. Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium | [View](./3964-minimum-lights-to-illuminate-a-road/) |
 | 29 Dec 2026 | [3530. Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | Hard | [View](./3530-maximum-profit-from-valid-topological-order-in-dag/) |
+| 30 Dec 2026 | [2053. Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | [View](./2053-kth-distinct-string-in-an-array/) |
