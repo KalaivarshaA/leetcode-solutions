@@ -13,3 +13,4 @@ Daily LeetCode solutions in Java, C++, Python and JavaScript.
 | 28 Dec 2026 | [3964. Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium | [View](./3964-minimum-lights-to-illuminate-a-road/) |
 | 29 Dec 2026 | [3530. Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | Hard | [View](./3530-maximum-profit-from-valid-topological-order-in-dag/) |
 | 30 Dec 2026 | [2053. Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | [View](./2053-kth-distinct-string-in-an-array/) |
+| 31 Dec 2026 | [1791. Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | Easy | [View](./1791-find-center-of-star-graph/) |
