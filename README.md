@@ -15,3 +15,4 @@ Daily LeetCode solutions in Java, C++, Python and JavaScript.
 | 30 Dec 2026 | [2053. Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | [View](./2053-kth-distinct-string-in-an-array/) |
 | 31 Dec 2026 | [1791. Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | Easy | [View](./1791-find-center-of-star-graph/) |
 | 01 Jan 2027 | [278. First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | [View](./278-first-bad-version/) |
+| 02 Jan 2027 | [1796. Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/) | Easy | [View](./1796-second-largest-digit-in-a-string/) |
